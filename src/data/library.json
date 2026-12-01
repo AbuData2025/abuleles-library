@@ -1,0 +1,705 @@
+[
+  {
+    "id": "about",
+    "category": "profile",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "bio",
+        "biography",
+        "profile"
+      ],
+      "phrases": [
+        "tell me about abulele",
+        "about abulele",
+        "who is abulele",
+        "who is he",
+        "tell me about him",
+        "tell me about yourself",
+        "introduce him",
+        "introduce abulele",
+        "about him"
+      ],
+      "keywords": [
+        "about",
+        "who",
+        "background",
+        "introduce"
+      ],
+      "weak": [
+        "abulele",
+        "person"
+      ]
+    },
+    "answer": "Abulele Mndini is an Information Technology graduate from Cape Town, South Africa, with a Diploma in Information Technology in Software Development from IIE Rosebank College. He has gained exposure to software development, data analytics and working with real-world data through training, workplace experience and personal projects. He enjoys building practical applications and is currently focusing on growing into a Junior Software Developer, Backend Developer or Full-Stack Developer."
+  },
+  {
+    "id": "location",
+    "category": "profile",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "location",
+        "city",
+        "country",
+        "based",
+        "live"
+      ],
+      "phrases": [
+        "where is he from",
+        "where does he live",
+        "where is he based",
+        "where does he come from",
+        "where he is from",
+        "where he lives",
+        "where is he located"
+      ],
+      "keywords": [
+        "from"
+      ],
+      "weak": [
+        "where"
+      ]
+    },
+    "answer": "Abulele is based in Cape Town, South Africa."
+  },
+  {
+    "id": "education",
+    "category": "education",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "education",
+        "study",
+        "diploma",
+        "degree",
+        "qualification",
+        "school",
+        "college",
+        "university",
+        "rosebank",
+        "iie",
+        "academic"
+      ],
+      "phrases": [
+        "where did he study",
+        "what did he study",
+        "did he graduate"
+      ],
+      "keywords": [
+        "graduate"
+      ],
+      "weak": []
+    },
+    "answer": "Abulele holds a Diploma in Information Technology in Software Development from IIE Rosebank College. His qualification focused on the foundations of information technology and software development."
+  },
+  {
+    "id": "certifications",
+    "category": "certifications",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "certification",
+        "certificate",
+        "certified",
+        "comptia",
+        "achievement",
+        "credential"
+      ],
+      "phrases": [
+        "data plus",
+        "data+"
+      ],
+      "keywords": [
+        "qualified"
+      ],
+      "weak": [
+        "data"
+      ]
+    },
+    "answer": "Abulele earned the CompTIA Data+ certification in October 2025. The certification demonstrates his knowledge of data concepts, data analysis, data management and working with data to support informed decisions."
+  },
+  {
+    "id": "experience",
+    "category": "experience",
+    "visibility": "public",
+    "needsReview": true,
+    "signals": {
+      "subject": [
+        "experience",
+        "employment",
+        "employer",
+        "internship"
+      ],
+      "phrases": [
+        "gain experience",
+        "gained experience",
+        "work experience",
+        "where has he worked",
+        "where did he work",
+        "work history",
+        "workplace experience",
+        "professional experience"
+      ],
+      "keywords": [],
+      "weak": [
+        "workplace",
+        "work"
+      ]
+    },
+    "answer": "Abulele has gained experience through the CAPACITI Data Analytics Associate programme, a workplace placement at BloodSA, and his own software development projects. Ask me about CAPACITI, BloodSA or his projects for more detail."
+  },
+  {
+    "id": "capaciti",
+    "category": "experience",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "capaciti"
+      ],
+      "phrases": [
+        "data analytics associate",
+        "analytics associate",
+        "training programme",
+        "data analytics programme"
+      ],
+      "keywords": [
+        "training",
+        "associate",
+        "cohort"
+      ],
+      "weak": [
+        "programme",
+        "data"
+      ]
+    },
+    "answer": "Abulele participated in the CAPACITI Data Analytics Associate programme, which combined technical training with workplace exposure. During the programme, he developed skills in SQL, Python, Excel, Power BI and data analytics. His training included working with databases, data analysis and reporting, helping him develop a foundation for working with real-world data."
+  },
+  {
+    "id": "bloodsa-tasks",
+    "category": "experience",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "responsibility",
+        "task",
+        "duty",
+        "icd",
+        "openmrs",
+        "haematology"
+      ],
+      "phrases": [
+        "what did he do at bloodsa",
+        "what did he do during his placement",
+        "day to day",
+        "icd 10",
+        "icd 11",
+        "deep dive",
+        "bone marrow",
+        "his responsibilities"
+      ],
+      "keywords": [
+        "conversion",
+        "mapping",
+        "video",
+        "bmt",
+        "dashboard",
+        "contribute",
+        "contribution"
+      ],
+      "weak": [
+        "daily"
+      ]
+    },
+    "answer": "During his BloodSA placement, Abulele worked on several data-related tasks and projects. These included data capture, working with REDCap and its dashboards, assisting with an ICD-10 to ICD-11 conversion project, exploring healthcare data structures, working with OpenMRS clinic form data, and assisting with the preparation and organisation of educational video content for Deep Dive Haematology and Bone Marrow Transplant resources."
+  },
+  {
+    "id": "bloodsa",
+    "category": "experience",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "bloodsa",
+        "redcap"
+      ],
+      "phrases": [
+        "blood sa",
+        "healthcare data",
+        "healthcare experience",
+        "work placement",
+        "workplace placement",
+        "his placement"
+      ],
+      "keywords": [
+        "placement",
+        "healthcare",
+        "health",
+        "medical",
+        "clinic",
+        "hospital",
+        "host"
+      ],
+      "weak": [
+        "data",
+        "workplace"
+      ]
+    },
+    "answer": "Abulele gained workplace experience at BloodSA through his CAPACITI placement, where he worked with healthcare-related data and operational systems. His responsibilities and tasks included data capture, working with REDCap, supporting reporting and dashboards, assisting with data-related projects, and working with healthcare classification data. This experience gave him exposure to real-world data processes, data quality and working within a healthcare environment."
+  },
+  {
+    "id": "project-momentum",
+    "category": "projects",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "momentum"
+      ],
+      "phrases": [
+        "fitness app",
+        "running app",
+        "fitness management",
+        "running and fitness"
+      ],
+      "keywords": [
+        "fitness",
+        "workout",
+        "exercise",
+        "tracker",
+        "runner",
+        "marathon"
+      ],
+      "weak": [
+        "training"
+      ]
+    },
+    "answer": "Momentum 2.0 is a running and fitness management application built by Abulele. It is designed to help users organise their fitness activities, manage running and training routines, track progress and build consistency. The project was developed using React, JavaScript and Firebase. Momentum 2.0 represents an improved version of the original Momentum project, with an emphasis on improving the user experience, functionality and overall application design. Future plans include Google Calendar integration, training reminders and phone notifications."
+  },
+  {
+    "id": "project-helpdesk",
+    "category": "projects",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "helpdesk",
+        "ticketing"
+      ],
+      "phrases": [
+        "help desk",
+        "ticket system",
+        "support tickets",
+        "it support",
+        "incident management",
+        "asp net"
+      ],
+      "keywords": [
+        "ticket",
+        "incident",
+        "firestore"
+      ],
+      "weak": [
+        "support",
+        "system"
+      ]
+    },
+    "answer": "HelpDesk Ticketing System 2.0 is an ongoing software development project designed to manage IT support requests and incidents. The project focuses on backend development using C# and ASP.NET Core, with an emphasis on API design, application architecture, health checks, structured error handling, documentation, automated testing foundations and database integration using Google Cloud Firestore. The project is still in development and is intended to demonstrate Abulele's growing backend engineering skills."
+  },
+  {
+    "id": "project-devtrack",
+    "category": "projects",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "devtrack"
+      ],
+      "phrases": [
+        "dev track"
+      ],
+      "keywords": [],
+      "weak": []
+    },
+    "answer": "DevTrack is one of Abulele's personal portfolio projects. It forms part of his hands-on development work and portfolio of software projects. Ask me about Momentum or HelpDesk Ticketing System 2.0 for more detailed project information."
+  },
+  {
+    "id": "project-matchday",
+    "category": "projects",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "matchday"
+      ],
+      "phrases": [
+        "match day"
+      ],
+      "keywords": [],
+      "weak": []
+    },
+    "answer": "Matchday is one of Abulele's personal web development projects. It forms part of his software development portfolio and reflects his interest in building web-based applications. More detailed information about its features and technical implementation can be added to the library as the project documentation is updated."
+  },
+  {
+    "id": "projects",
+    "category": "projects",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "project",
+        "portfolio"
+      ],
+      "phrases": [
+        "worked on",
+        "has he created",
+        "has he made",
+        "has he built",
+        "did he build",
+        "did he create",
+        "did he make",
+        "what has he developed",
+        "what has he created",
+        "what has he built",
+        "what has he made",
+        "side project",
+        "github"
+      ],
+      "keywords": [
+        "built",
+        "build",
+        "created",
+        "create",
+        "made",
+        "developed",
+        "develop"
+      ],
+      "weak": [
+        "app",
+        "application",
+        "software",
+        "using",
+        "work"
+      ]
+    },
+    "answer": "Abulele has developed personal software projects to practise his development skills and solve practical problems. His portfolio includes Momentum, a running and fitness application, and HelpDesk Ticketing System, an IT support ticket management application. He has also worked on projects such as DevTrack and Matchday. He uses his projects to develop his technical skills, explore new technologies and gain practical software development experience."
+  },
+  {
+    "id": "software-development-skills",
+    "category": "skills",
+    "visibility": "public",
+    "needsReview": true,
+    "signals": {
+      "subject": [
+        "react",
+        "javascript",
+        "html",
+        "css",
+        "firebase",
+        "frontend",
+        "backend",
+        "fullstack",
+        "csharp",
+        "c#",
+        "dotnet",
+        "web"
+      ],
+      "phrases": [
+        "front end",
+        "back end",
+        "full stack",
+        "web development",
+        "software development",
+        "asp net",
+        "rest api"
+      ],
+      "keywords": [
+        "api",
+        "coding",
+        "code",
+        "developer"
+      ],
+      "weak": [
+        "development",
+        "stack"
+      ]
+    },
+    "answer": "Abulele has worked with JavaScript, React, HTML, CSS and Firebase while building personal software projects. He is currently strengthening his C# and .NET skills, with a focus on backend development, building APIs, application architecture, database integration, authentication, error handling and writing maintainable software."
+  },
+  {
+    "id": "data-analytics-skills",
+    "category": "skills",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "sql",
+        "python",
+        "excel",
+        "powerbi",
+        "analyst",
+        "analytics",
+        "database",
+        "visualisation",
+        "visualization"
+      ],
+      "phrases": [
+        "data skills",
+        "data analytics",
+        "data analysis",
+        "power bi",
+        "data analyst",
+        "data visualisation",
+        "data visualization"
+      ],
+      "keywords": [
+        "reporting",
+        "dashboard",
+        "query",
+        "statistics",
+        "report"
+      ],
+      "weak": [
+        "data"
+      ]
+    },
+    "answer": "Abulele has a foundation in data analytics and has worked with SQL, Python, Microsoft Excel and Power BI. His experience and training include querying databases, working with data, preparing information for analysis, creating reports and exploring data visualisations. He also has exposure to healthcare data systems and reporting workflows."
+  },
+  {
+    "id": "skills-current-learning",
+    "category": "learning",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "learning"
+      ],
+      "phrases": [
+        "currently learning",
+        "what is he learning",
+        "what is he currently learning",
+        "currently working on",
+        "working on",
+        "areas of growth",
+        "what is he improving"
+      ],
+      "keywords": [
+        "currently",
+        "improve",
+        "strengthen",
+        "practise",
+        "practice",
+        "beginner"
+      ],
+      "weak": []
+    },
+    "answer": "Abulele is currently prioritising his software development foundations, particularly C# and .NET. He is revisiting core programming concepts and working toward becoming more confident with backend development, REST APIs, application logic, databases, authentication, error handling, testing and building complete applications."
+  },
+  {
+    "id": "skills-summary",
+    "category": "skills",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "skill",
+        "technology",
+        "tool",
+        "stack",
+        "strength"
+      ],
+      "phrases": [
+        "technical skills",
+        "what technologies does he use",
+        "what tech does he use",
+        "what tools does he use",
+        "tech stack",
+        "programming languages",
+        "what can he code",
+        "what does he code in",
+        "good at",
+        "key skills",
+        "does he know"
+      ],
+      "keywords": [
+        "technical",
+        "tech",
+        "programming",
+        "summary",
+        "language"
+      ],
+      "weak": [
+        "use",
+        "list"
+      ]
+    },
+    "answer": "Abulele's technical toolkit includes JavaScript, React, HTML, CSS, Firebase, SQL, Python, Excel and Power BI. He has also worked with data and application platforms such as REDCap and has exposure to OpenMRS. He is currently developing his C#, .NET and backend engineering skills."
+  },
+  {
+    "id": "career-goals",
+    "category": "career",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "goal",
+        "aspiration",
+        "ambition",
+        "career"
+      ],
+      "phrases": [
+        "career goals",
+        "career direction",
+        "looking for",
+        "open to work",
+        "available for hire",
+        "what role",
+        "what roles",
+        "what job",
+        "what kind of job",
+        "what is he looking for",
+        "hire him",
+        "hiring him"
+      ],
+      "keywords": [
+        "junior",
+        "job",
+        "role",
+        "hire",
+        "hiring",
+        "future",
+        "opportunity",
+        "profession"
+      ],
+      "weak": [
+        "developer"
+      ]
+    },
+    "answer": "Abulele is pursuing opportunities to begin and grow his career in software development. His primary career interests are Junior Software Developer, Junior Full-Stack Developer and Junior Backend Developer roles. He is particularly interested in opportunities where he can contribute to real projects, strengthen his programming skills, learn from experienced developers and grow into a capable software engineer."
+  },
+  {
+    "id": "interests",
+    "category": "interests",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "hobby",
+        "interest",
+        "pastime"
+      ],
+      "phrases": [
+        "outside work",
+        "outside of work",
+        "outside of tech",
+        "free time",
+        "for fun",
+        "what does he enjoy",
+        "what does he like",
+        "what does he do for fun",
+        "off the clock",
+        "when hes not coding",
+        "when he is not coding"
+      ],
+      "keywords": [
+        "enjoy",
+        "fun",
+        "gaming",
+        "game",
+        "football",
+        "hiking",
+        "cooking",
+        "running",
+        "reading",
+        "sport",
+        "activity"
+      ],
+      "weak": [
+        "outside",
+        "free",
+        "personal",
+        "like"
+      ]
+    },
+    "answer": "Outside of technology, Abulele enjoys gaming, football, hiking, cooking, running and reading. He enjoys a balance of activities, from sports and outdoor adventures to gaming and relaxing with a good book."
+  },
+  {
+    "id": "personality",
+    "category": "profile",
+    "visibility": "public",
+    "signals": {
+      "subject": [
+        "personality",
+        "character",
+        "trait"
+      ],
+      "phrases": [
+        "what is he like",
+        "describe him",
+        "describe abulele",
+        "what kind of person",
+        "kind of person"
+      ],
+      "keywords": [
+        "motivated",
+        "ambitious",
+        "describe"
+      ],
+      "weak": [
+        "person"
+      ]
+    },
+    "answer": "Abulele is someone who enjoys learning through practical experience. He likes taking ideas and turning them into projects, exploring technologies and improving what he has already built. He is currently focused on developing his software engineering abilities and finding opportunities to apply his skills in a professional environment."
+  },
+  {
+    "id": "private-age",
+    "category": "personal",
+    "visibility": "private",
+    "signals": {
+      "subject": [
+        "age",
+        "birthday",
+        "born",
+        "dob",
+        "birthdate"
+      ],
+      "phrases": [
+        "how old",
+        "date of birth",
+        "birth date",
+        "birth year",
+        "years old",
+        "when was he born"
+      ],
+      "keywords": [],
+      "weak": []
+    },
+    "answer": "That information belongs to the private collection, so I can't share it. I can tell you about Abulele's education, professional background, projects, skills or interests instead."
+  },
+  {
+    "id": "private-contact",
+    "category": "contact",
+    "visibility": "restricted",
+    "signals": {
+      "subject": [
+        "email",
+        "address",
+        "cellphone",
+        "telephone",
+        "whatsapp",
+        "salary",
+        "passport",
+        "contact",
+        "income"
+      ],
+      "phrases": [
+        "phone number",
+        "his phone",
+        "cell number",
+        "mobile number",
+        "home address",
+        "id number",
+        "identity number",
+        "how much does he earn",
+        "how much does he make",
+        "email address",
+        "reach him",
+        "get hold of him",
+        "contact details",
+        "contact info"
+      ],
+      "keywords": [],
+      "weak": []
+    },
+    "answer": "Personal contact details are kept outside the public library. If you are looking to connect with Abulele professionally, please use a contact method that he has chosen to make publicly available."
+  }
+]
